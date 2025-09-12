@@ -1,6 +1,7 @@
 Art Explorer is a simple web app that displays random artworks from the Art Institute of Chicago API. Users can just click the button that says "see another" to view different artworks, along with the title, artist, and date.
 
-Live Demo: Available on GitHub Pages
+Live Demo: Available on GitHub Pages or
+https://carlanoemi-pixel.github.io/art-project/
 
 Features:
 - Fetches artwork data from a public API (in JSON format)
