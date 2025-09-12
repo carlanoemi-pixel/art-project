@@ -21,4 +21,7 @@ async function fetchRandomArtwork() {
         <p><strong>Artist:</strong> ${art.artist_title || "Unknown"}</p>
         <p><strong>Date:</strong> ${art.date_display || "Unknown"}</p>
         `;
-        
+    } catch (err) {
+        artworkDiv.innerHTML = "<p>Failed to load artwork. Try again.</p>";
+    }
+}
