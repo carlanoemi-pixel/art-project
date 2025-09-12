@@ -12,7 +12,7 @@ async function fetchRandomArtwork() {
         const randomIndex = Math.floor(Math.random() * artworks.length);
         const art = artworks[randomIndex];
 
-        const imageID = art.image_id;
+        const imageId = art.image_id;
         const imageUrl = `htttps;//www.artic.edu/iiif/2/${imageId}/full/843,/0/default.jpg`;
        
         artworkDiv.innerHTML = `
