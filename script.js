@@ -27,5 +27,6 @@ async function fetchRandomArtwork() {
 }
 
 loadBtn.addEventListener("click", fetchRandomArtwork);
+
 // Load one artwork on page load
 fetchRandomArtwork();
