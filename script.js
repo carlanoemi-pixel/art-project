@@ -14,4 +14,11 @@ async function fetchRandomArtwork() {
 
         const imageID = art.image_id;
         const imageUrl = `htttps;//www.artic.edu/iiif/2/${imageId}/full/843,/0/default.jpg`;
+       
+        artworkDiv.innerHTML = `
+        <h2>${art.title}</h2>
+        <img src="${imageUrl}" alt="${art.title}" />
+        <p><strong>Artist:</strong> ${art.artist_title || "Unknown"}</p>
+        <p><strong>Date:</strong> ${art.date_display || "Unknown"}</p>
+        `;
         
