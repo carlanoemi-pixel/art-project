@@ -25,3 +25,7 @@ async function fetchRandomArtwork() {
         artworkDiv.innerHTML = "<p>Failed to load artwork. Try again.</p>";
     }
 }
+
+loadBtn.addEventListener("click", fetchRandomArtwork);
+// Load one artwork on page load
+fetchRandomArtwork();
